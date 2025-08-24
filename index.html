@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Basmah ❤️</title>
+<style>
+  body {
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+  }
+  .message {
+    text-align: center;
+    color: #fff;
+    font-size: 2em;
+    max-width: 600px;
+    line-height: 1.5em;
+    animation: fadeIn 3s ease-in-out forwards;
+    opacity: 0;
+  }
+  @keyframes fadeIn {
+    to { opacity: 1; }
+  }
+  .heart {
+    position: absolute;
+    font-size: 2em;
+    animation: float 4s linear infinite;
+    opacity: 0.8;
+  }
+  @keyframes float {
+    0% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-100px) rotate(180deg); }
+    100% { transform: translateY(-200px) rotate(360deg); }
+  }
+</style>
+</head>
+<body>
+<div class="message">
+  <p>Hey Basmah ❤️,</p>
+  <p>I know we’ve just started this beautiful journey together, but I can’t help feeling so grateful to have met you. Every time I think of you, my heart smiles, and I can’t wait for all the little moments we’re going to share—laughing together, learning about each other, and just enjoying every second of being close.</p>
+  <p>I hope right now I could hold your hand, see your smile, and tell you in person how amazing you are. I love you, Basmah, and I can’t wait to see where this journey takes us. 🌹</p>
+  <p>Always thinking of you, 💖</p>
+</div>
+
+<script>
+  // Create floating hearts
+  const colors = ['#ff6b6b','#ffb6b9','#f5a623','#ff9ff3'];
+  function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.style.left = Math.random() * window.innerWidth + 'px';
+    heart.style.color = colors[Math.floor(Math.random() * colors.length)];
+    heart.innerHTML = '❤️';
+    heart.style.fontSize = (Math.random() * 30 + 20) + 'px';
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 4000);
+  }
+  setInterval(createHeart, 300);
+</script>
+</body>
+</html>
